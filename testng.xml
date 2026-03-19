@@ -1,0 +1,7 @@
+<suite name="cucumber suite">
+	<test name="cucumber tests">
+		<classes>
+			<class name="runners.TestRunner"/>
+		</classes>
+	</test>
+</suite>
